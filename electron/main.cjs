@@ -718,6 +718,7 @@ function createWindow() {
 /* ---- app lifecycle ---- */
 
 app.setName("Markdown Editor");
+// Must match appId in electron-builder.yml (the Windows AppUserModelID).
 if (process.platform === "win32") app.setAppUserModelId("com.magflux.markdowneditor");
 
 /* Menu: none on Windows/Linux (the editor's own keybinds own every shortcut).
